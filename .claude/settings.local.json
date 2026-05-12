@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(Get-ChildItem -Path \"c:\\\\dev\\\\codettk\\\\auto-work\" -Recurse -Force)",
+      "Bash(Select-Object FullName, PSIsContainer)",
+      "Bash(Sort-Object FullName)",
+      "Bash(Format-Table -AutoSize)",
+      "Bash(python3 -c ' *)",
+      "Bash(python3 -c \"import sys; data=sys.stdin.buffer.read\\(\\); print\\(data.decode\\('utf-8', errors='replace'\\)[:30000]\\)\")",
+      "Bash(npx create-next-app@latest . --typescript --tailwind=false --eslint --app --src-dir --import-alias \"@/*\" --use-npm)"
+    ]
+  }
+}
