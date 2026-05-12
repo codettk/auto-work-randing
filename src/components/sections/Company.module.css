@@ -1,0 +1,75 @@
+.grid {
+  display: grid;
+  grid-template-columns: 1fr 1.2fr;
+  gap: 64px;
+  align-items: center;
+}
+
+.card {
+  padding: 32px;
+  position: relative;
+  transform: rotate(-1deg);
+  background: var(--ink) !important;
+  color: var(--paper);
+  border-color: var(--ink) !important;
+  min-height: 320px;
+}
+
+.greeting {
+  font-size: 26px;
+  color: var(--gold);
+  font-family: var(--font-hand);
+}
+
+.name {
+  font-family: var(--font-serif);
+  font-size: 38px;
+  font-weight: 700;
+  line-height: 1.2;
+  margin-top: 8px;
+}
+
+.about {
+  margin-top: 24px;
+  color: rgba(251, 247, 238, 0.78);
+  font-size: 15px;
+  line-height: 1.7;
+}
+
+.pills {
+  margin-top: 28px;
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.pill {
+  background: transparent !important;
+  border-color: rgba(251, 247, 238, 0.3) !important;
+  color: var(--paper) !important;
+}
+
+.title {
+  font-family: var(--font-serif);
+  font-size: 44px;
+  line-height: 1.15;
+  margin: 0;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+}
+
+.p1, .p2 {
+  margin-top: 24px;
+  color: var(--muted);
+  font-size: 16px;
+  line-height: 1.7;
+}
+
+.p2 { margin-top: 16px; }
+
+@media (max-width: 900px) {
+  .grid {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+}

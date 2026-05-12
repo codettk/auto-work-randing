@@ -1,0 +1,6 @@
+.stitch {
+  height: 0;
+  border: 0;
+  border-top: 1.5px dashed var(--line);
+  margin: 0;
+}

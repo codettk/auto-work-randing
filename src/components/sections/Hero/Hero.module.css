@@ -1,0 +1,175 @@
+.hero {
+  padding: 80px 0;
+}
+
+/* Split layout */
+.splitGrid {
+  display: grid;
+  grid-template-columns: 1.05fr 1fr;
+  gap: 64px;
+  align-items: center;
+}
+
+.eyebrow {
+  margin-bottom: 24px;
+}
+
+.title {
+  font-family: var(--font-serif);
+  font-size: clamp(40px, 5.6vw, 76px);
+  line-height: 1.08;
+  margin: 0;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+.sub {
+  font-size: 17px;
+  line-height: 1.65;
+  color: var(--muted);
+  margin-top: 28px;
+  max-width: 520px;
+}
+
+.ctas {
+  display: flex;
+  gap: 16px;
+  margin-top: 36px;
+  flex-wrap: wrap;
+}
+
+.stats {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+  margin-top: 40px;
+  color: var(--muted);
+  font-size: 14px;
+  flex-wrap: wrap;
+}
+
+.badge {
+  border-color: var(--terra) !important;
+  color: var(--terra) !important;
+  font-weight: 700;
+}
+
+/* Diagram panel */
+.diagramWrap {
+  position: relative;
+  min-height: 460px;
+}
+
+.diagramCard {
+  position: relative;
+  padding: 24px;
+  transform: rotate(-1deg);
+  box-shadow: 12px 12px 0 0 rgba(31, 26, 18, 0.08);
+}
+
+/* Centered layout */
+.centeredWrap {
+  text-align: center;
+}
+
+.centeredTitle {
+  font-family: var(--font-serif);
+  font-size: clamp(40px, 6vw, 88px);
+  line-height: 1.05;
+  margin: 0 auto;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  max-width: 980px;
+}
+
+.centeredSub {
+  font-size: 17px;
+  line-height: 1.65;
+  color: var(--muted);
+  margin-top: 28px;
+  max-width: 620px;
+  margin-inline: auto;
+}
+
+.centeredCtas {
+  display: flex;
+  gap: 16px;
+  margin-top: 36px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.centeredDiagram {
+  position: relative;
+  margin-top: 64px;
+  max-width: 760px;
+  margin-inline: auto;
+}
+
+/* Fullbleed layout */
+.fullBleedCard {
+  position: relative;
+  overflow: hidden;
+  background: linear-gradient(135deg, var(--paper) 0%, var(--cream-2) 100%);
+  padding: 80px 64px;
+  min-height: 560px;
+}
+
+.fullBleedBg {
+  position: absolute;
+  right: -40px;
+  bottom: -120px;
+  font-size: 540px;
+  line-height: 1;
+  color: var(--terra);
+  opacity: 0.07;
+  font-weight: 700;
+  pointer-events: none;
+  font-family: var(--font-serif);
+}
+
+.fullBleedDiagram {
+  position: absolute;
+  right: 48px;
+  top: 48px;
+  width: 380px;
+  transform: rotate(2deg);
+  border: 1px solid var(--line);
+  background: var(--paper);
+  border-radius: 14px;
+  padding: 16px;
+  box-shadow: 10px 10px 0 0 rgba(31, 26, 18, 0.06);
+}
+
+.fullBleedContent {
+  position: relative;
+  max-width: 580px;
+}
+
+.fullBleedTitle {
+  font-family: var(--font-serif);
+  font-size: clamp(40px, 5.4vw, 72px);
+  line-height: 1.08;
+  margin: 0;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .splitGrid {
+    grid-template-columns: 1fr !important;
+    gap: 40px !important;
+  }
+
+  .fullBleedDiagram {
+    display: none;
+  }
+}
+
+@media (max-width: 640px) {
+  .fullBleedCard {
+    padding: 48px 24px;
+    min-height: auto;
+  }
+}

@@ -1,0 +1,79 @@
+.section {
+  background: var(--cream-2);
+  border-top: 1px solid var(--line-soft);
+  border-bottom: 1px solid var(--line-soft);
+}
+
+.tabs {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-bottom: 28px;
+}
+
+.tab {
+  padding: 10px 18px;
+  border-radius: 999px;
+  border: 1.5px solid var(--line);
+  background: var(--paper);
+  color: var(--ink-2);
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.15s ease;
+  font-family: var(--font-sans);
+}
+
+.tabActive {
+  border-color: var(--ink);
+  background: var(--ink);
+  color: var(--paper);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  padding: 24px;
+  position: relative;
+  overflow: hidden;
+}
+
+.priceBadge {
+  position: absolute;
+  top: 0;
+  right: 0;
+  background: var(--terra);
+  color: var(--paper);
+  font-size: 12px;
+  font-weight: 700;
+  padding: 5px 12px;
+  border-bottom-left-radius: 12px;
+}
+
+.saving {
+  color: var(--sage-2);
+  font-size: 18px;
+  font-weight: 700;
+  margin-bottom: 8px;
+  font-family: var(--font-hand);
+}
+
+.title {
+  margin: 0 0 10px;
+  font-family: var(--font-serif);
+  font-size: 22px;
+  font-weight: 700;
+  line-height: 1.25;
+  padding-right: 60px;
+}
+
+.desc {
+  margin: 0;
+  font-size: 14.5px;
+  line-height: 1.6;
+  color: var(--ink-2);
+}

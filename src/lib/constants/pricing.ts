@@ -1,0 +1,46 @@
+export const PRICING_TIERS = [
+  {
+    name: "소",
+    label: "작은 도구",
+    price: "30만원",
+    priceFrom: "부터",
+    tag: "1~2일 작업",
+    includes: [
+      "단일 작업 자동화",
+      "엑셀·메일·알림톡 등 1가지 흐름",
+      "사용법 화상 안내",
+      "1주 무상 수정",
+    ],
+    best: false,
+  },
+  {
+    name: "중",
+    label: "표준 패키지",
+    price: "70만원",
+    priceFrom: "부터",
+    tag: "5~10일 작업",
+    includes: [
+      "여러 단계의 작업 자동화",
+      "데이터 수집·정리·발송 결합",
+      "결과물 미리보기 1회",
+      "1개월 무상 유지보수",
+      "30분 사용 교육",
+    ],
+    best: true,
+  },
+  {
+    name: "대",
+    label: "맞춤 솔루션",
+    price: "150만원",
+    priceFrom: "부터",
+    tag: "2~4주 작업",
+    includes: [
+      "복합 시스템·웹 대시보드",
+      "외부 시스템 연동 (POS·ERP 등)",
+      "월간 리포트 자동 생성",
+      "3개월 무상 유지보수",
+      "현장 방문 미팅 가능",
+    ],
+    best: false,
+  },
+] as const;

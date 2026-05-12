@@ -1,0 +1,19 @@
+.stamp {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-family: var(--font-sans);
+  font-weight: 700;
+  font-size: 12px;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--terra);
+}
+
+.stamp::before {
+  content: "";
+  width: 22px;
+  height: 1px;
+  background: var(--terra);
+  flex-shrink: 0;
+}

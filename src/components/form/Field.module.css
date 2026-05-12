@@ -1,0 +1,41 @@
+.field {
+  margin-bottom: 18px;
+}
+
+.label {
+  display: block;
+  font-size: 13.5px;
+  font-weight: 600;
+  color: var(--ink-2);
+  margin-bottom: 8px;
+}
+
+.required {
+  color: var(--terra);
+  margin-left: 4px;
+}
+
+/* Shared input styles — applied globally via :global so child components inherit */
+:global(.cs-input) {
+  width: 100%;
+  padding: 14px 16px;
+  border-radius: 12px;
+  border: 1.5px solid var(--line);
+  background: var(--cream);
+  color: var(--ink);
+  font-family: var(--font-sans);
+  font-size: 15px;
+  transition: border-color 0.15s ease, background 0.15s ease;
+  outline: none;
+}
+
+:global(.cs-input:focus) {
+  border-color: var(--terra);
+  background: var(--paper);
+}
+
+:global(textarea.cs-input) {
+  resize: vertical;
+  min-height: 120px;
+  line-height: 1.6;
+}

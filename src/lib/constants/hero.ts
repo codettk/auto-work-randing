@@ -1,0 +1,15 @@
+export const HERO_COPY = {
+  eyebrow: "소상공인을 위한 단순 업무 자동화",
+  titleLine1: "반복되는 그 일,",
+  titleLine2: "이제 ",
+  titleHighlight: "프로그램이",
+  titleLine3: " 대신 합니다.",
+  sub: "엑셀 정리, 이메일 발송, 알림톡, 데이터 수집까지. 매일 손으로 반복하던 작업을 한 번 만들어두면 끝나는 자동화로 바꿔드려요.",
+  ctaPrimary: "무료 업무 진단 받기",
+  ctaSecondary: "자동화 사례 보기",
+  badge: "30만원~ · 평균 7일 납품",
+  stat1: "140+",
+  stat1Label: "누적 의뢰",
+  stat2: "4.9",
+  stat2Label: "/5 평균 만족도",
+} as const;

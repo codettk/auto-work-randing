@@ -1,0 +1,99 @@
+.grid {
+  display: grid;
+  grid-template-columns: 1fr 1.2fr;
+  gap: 32px;
+  align-items: stretch;
+}
+
+.inputCard {
+  padding: 32px;
+  background: var(--paper);
+}
+
+.hint {
+  margin-top: 8px;
+  padding-top: 20px;
+  border-top: 1px dashed var(--line);
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.outputCard {
+  padding: 36px;
+  background: var(--ink) !important;
+  color: var(--paper);
+  border-color: var(--ink) !important;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 16px;
+  position: relative;
+  overflow: hidden;
+}
+
+.bgText {
+  position: absolute;
+  right: -30px;
+  bottom: -90px;
+  font-size: 280px;
+  color: var(--terra);
+  opacity: 0.15;
+  font-weight: 700;
+  line-height: 1;
+  pointer-events: none;
+  font-family: var(--font-serif);
+}
+
+.yearLabel {
+  color: var(--gold);
+  font-size: 22px;
+  font-family: var(--font-hand);
+}
+
+.stats {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.stat {
+  position: relative;
+}
+
+.statLabel {
+  font-size: 13px;
+  color: rgba(251, 247, 238, 0.65);
+  margin-bottom: 4px;
+}
+
+.statValue {
+  font-family: var(--font-serif);
+  font-weight: 700;
+  line-height: 1;
+  letter-spacing: -0.02em;
+  color: var(--paper);
+}
+
+.statValueBig    { font-size: 64px; }
+.statValueNormal { font-size: 36px; }
+.statValueHighlight {
+  font-size: 44px;
+  color: var(--gold);
+}
+
+.statUnit {
+  font-size: 18px;
+  margin-left: 8px;
+  color: rgba(251, 247, 238, 0.7);
+  font-family: var(--font-sans);
+  font-weight: 600;
+}
+
+.statUnitBig { font-size: 24px; }
+
+@media (max-width: 900px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+}

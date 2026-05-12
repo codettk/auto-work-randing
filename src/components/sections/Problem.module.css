@@ -1,0 +1,83 @@
+.section {
+  background: var(--cream-2);
+  border-top: 1px solid var(--line-soft);
+  border-bottom: 1px solid var(--line-soft);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  padding: 24px;
+  position: relative;
+}
+
+.cardHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 14px;
+}
+
+.tag {
+  background: var(--gold-soft) !important;
+  border-color: transparent !important;
+  font-weight: 700;
+  color: var(--ink) !important;
+  font-size: 11.5px;
+  letter-spacing: 0.1em;
+}
+
+.time {
+  color: var(--terra);
+  font-size: 17px;
+  font-weight: 700;
+  font-family: var(--font-hand);
+}
+
+.text {
+  margin: 0;
+  font-family: var(--font-serif);
+  font-size: 19px;
+  line-height: 1.5;
+  color: var(--ink);
+}
+
+.banner {
+  margin-top: 56px;
+  display: flex;
+  justify-content: center;
+}
+
+.bannerCard {
+  padding: 20px 28px;
+  background: var(--ink) !important;
+  color: var(--paper);
+  border-color: var(--ink) !important;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.bannerText {
+  font-size: 17px;
+}
+
+.bannerStar {
+  font-size: 22px;
+  color: var(--gold);
+  font-family: var(--font-hand);
+}
+
+.bannerBig {
+  font-family: var(--font-serif);
+  font-size: 24px;
+  margin-left: 8px;
+  color: var(--gold);
+  font-weight: 700;
+}

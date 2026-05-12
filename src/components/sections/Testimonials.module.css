@@ -1,0 +1,75 @@
+.section {
+  background: var(--paper);
+  border-top: 1px solid var(--line-soft);
+  border-bottom: 1px solid var(--line-soft);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 24px;
+}
+
+.figure {
+  margin: 0;
+  padding: 28px;
+  background: var(--cream);
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  position: relative;
+}
+
+.quote {
+  font-family: var(--font-serif);
+  font-size: 56px;
+  line-height: 0.8;
+  color: var(--terra);
+  margin-bottom: -10px;
+}
+
+.blockquote {
+  margin: 0;
+  font-family: var(--font-serif);
+  font-size: 18px;
+  line-height: 1.6;
+  color: var(--ink);
+}
+
+.figcaption {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-top: 24px;
+  padding-top: 20px;
+  border-top: 1px dashed var(--line);
+}
+
+.avatar {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  font-family: var(--font-serif);
+  font-weight: 700;
+  color: var(--ink);
+  font-size: 18px;
+  flex-shrink: 0;
+}
+
+.name {
+  font-weight: 700;
+  font-size: 14.5px;
+}
+
+.role {
+  color: var(--muted);
+  font-size: 12.5px;
+}
+
+.tag {
+  margin-left: auto;
+  font-size: 11px;
+  font-weight: 700;
+  border-color: transparent !important;
+}
